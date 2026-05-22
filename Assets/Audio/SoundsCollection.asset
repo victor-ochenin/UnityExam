@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92352e92c089e854586952ee7843f4d8, type: 3}
+  m_Name: SoundsCollection
+  m_EditorClassIdentifier: Assembly-CSharp::AudioCollection
+  collection:
+  - name: Victory
+    clip: {fileID: 8300000, guid: 4b0253d238e7c2742a07224abea05b7b, type: 3}
+  - name: Defeat game
+    clip: {fileID: 8300000, guid: 2c6e6d6c03d97e048ba51a37fb36840a, type: 3}
+  - name: Recharge
+    clip: {fileID: 8300000, guid: 8f138b761440bcd4ba63bc56a7096a2b, type: 3}
+  - name: Defeat 1
+    clip: {fileID: 8300000, guid: 06543dcad9323044c8fed193aa69a78b, type: 3}
+  - name: Defeat 2
+    clip: {fileID: 8300000, guid: 65e7f795af9396849aca240ef9abdfb9, type: 3}
+  - name: Common button
+    clip: {fileID: 8300000, guid: 352d5303624918e4aa62d79601226eea, type: 3}
+  - name: Bank button
+    clip: {fileID: 8300000, guid: 3097cf67eb90bec44a4252a9c57f3a34, type: 3}
+  - name: Base attack
+    clip: {fileID: 8300000, guid: a615103cca1d4744194d38a14b2cf9bf, type: 3}
+  - name: Player attack
+    clip: {fileID: 8300000, guid: 5926db60814d7a745bcc32c56bed84ef, type: 3}
+  - name: Enemy attack
+    clip: {fileID: 8300000, guid: 6217b4c60e656e047b5769f7c6358b1a, type: 3}
